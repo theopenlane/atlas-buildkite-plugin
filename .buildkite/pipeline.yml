@@ -8,7 +8,7 @@ steps:
 
   - label: ":rocket: Test"
     plugins:
-      docker-compose#v5.10.0:
+      docker-compose#v5.18.0:
         run: tests
         cli-version: 2
 
